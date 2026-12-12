@@ -146,5 +146,29 @@
     </main>
 
     <script src="script.js"></script>
+
+
+<!-- COMMENT SECTION -->
+<section id="comments" class="comments-section">
+    <h2>Visitors' Comments</h2>
+    <p>Feel free to share your thoughts about my portfolio!</p>
+
+    <div id="disqus_thread"></div>
+
+    <script>
+        var disqus_config = function () {
+            this.page.url = window.location.href;
+            this.page.identifier = "cresente-portfolio";
+        };
+
+        (function() {
+            var d = document, s = d.createElement('script');
+            s.src = 'https://cresente-portfolio.disqus.com/embed.js';
+            s.setAttribute('data-timestamp', +new Date());
+            (d.head || d.body).appendChild(s);
+        })();
+    </script>
+</section>
+
 </body>
 </html>
