@@ -536,3 +536,27 @@ footer {
 .social-btn:hover .social-icon {
     transform: scale(1.2);
 }
+
+/* COMMENTS SECTION */
+.comments-section {
+    padding: 60px 10%;
+    background: #f8fafc;
+    text-align: center;
+}
+
+.comments-section h2 {
+    font-size: 30px;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.comments-section p {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+#disqus_thread {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+}
