@@ -27,7 +27,6 @@
             <!-- HOME -->
             <section id="home" class="page hero">
                 <div class="intro">
-
                     <h3>Hello, I'm</h3>
                     <h1>Cresente Hortezuela</h1>
                     <h2>BSIT Student &amp; Aspiring Web Developer</h2>
@@ -52,7 +51,6 @@
             <!-- ABOUT -->
             <section id="about" class="page section">
                 <div class="page-content">
-
                     <h2>About <span>Me</span></h2>
 
                     <p>
@@ -62,18 +60,15 @@
                         is to become a skilled web developer and
                         build useful and creative websites.
                     </p>
-
                 </div>
             </section>
 
             <!-- SKILLS -->
             <section id="skills" class="page section skills-section">
                 <div class="page-content">
-
                     <h2>My <span>Skills</span></h2>
 
                     <div class="skills-container">
-
                         <div class="skill-card">
                             <h3>HTML</h3>
                             <p>Creating website structure.</p>
@@ -88,9 +83,7 @@
                             <h3>Python</h3>
                             <p>Learning programming logic.</p>
                         </div>
-
                     </div>
-
                 </div>
             </section>
 
@@ -153,4 +146,42 @@
                     </div>
 
                     <a href="#home" class="btn" data-page="0">
-                       
+                        Back to Home
+                    </a>
+
+                    <footer>
+                        <p>
+                            &copy; 2026 Cresente Hortezuela | My Portfolio
+                        </p>
+                    </footer>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- PORTFOLIO JAVASCRIPT -->
+    <script src="script.js"></script>
+
+    <!-- DISQUS SCRIPT: LOAD ONLY ONCE -->
+    <script>
+        var disqus_config = function () {
+            this.page.url = window.location.href;
+            this.page.identifier = "cresente-portfolio";
+        };
+
+        (function () {
+            var d = document;
+            var s = d.createElement('script');
+
+            s.src = 'https://cresente-portfolio.disqus.com/embed.js';
+            s.setAttribute('data-timestamp', +new Date());
+
+            (d.head || d.body).appendChild(s);
+        })();
+    </script>
+
+</body>
+</html>
+```
