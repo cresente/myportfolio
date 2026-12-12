@@ -560,3 +560,32 @@ footer {
     margin: 0 auto;
     text-align: left;
 }
+
+/* FIX VERTICAL SCROLLING */
+html, body {
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+.slider {
+    height: calc(100vh - 75px);
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.pages-track {
+    height: auto;
+    min-height: 100%;
+    align-items: flex-start;
+}
+
+.page {
+    height: auto;
+    min-height: calc(100vh - 75px);
+    overflow: visible;
+    box-sizing: border-box;
+}
+
+.comments-section {
+    margin-bottom: 40px;
+}
